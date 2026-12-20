@@ -1,0 +1,23 @@
+{
+ "slug": "bufflozip",
+ "name": "BuffloZip",
+ "kind": "linux",
+ "version": "v28",
+ "display_version": "0.28.0",
+ "released_at": "2026-12-20",
+ "summary": "아이콘·폰트 사이즈로 되돌렸습니다**: 본문 13px(v27 14.5px),",
+ "category": "데스크톱·유틸리티",
+ "title_ko": "BuffloZip",
+ "title_en": "BuffloZip",
+ "oneline_ko": "아이콘·폰트 사이즈로 되돌렸습니다**: 본문 13px(v27 14.5px),",
+ "oneline_en": "아이콘·폰트 사이즈로 되돌렸습니다**: 본문 13px(v27 14.5px),",
+ "intro_ko": "아이콘·폰트 사이즈로 되돌렸습니다**: 본문 13px(v27 14.5px),",
+ "intro_en": "아이콘·폰트 사이즈로 되돌렸습니다**: 본문 13px(v27 14.5px),",
+ "install_ko": "",
+ "install_en": "",
+ "file_name": "",
+ "github_url": "https://github.com/bufflo-apps/BuffloZip",
+ "download_url": "https://github.com/bufflo-apps/BuffloZip/releases/download/v0.28.0/BuffloZip_0.28.0_amd64.AppImage",
+ "icon_url": "https://raw.githubusercontent.com/bufflo-apps/BuffloZip/main/docs/icon.png",
+ "screenshot_url": ""
+}

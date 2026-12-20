@@ -1,0 +1,19 @@
+{
+  "name": "BuffloZip",
+  "slug": "bufflozip",
+  "version": "0.28.0",
+  "category": "Utilities",
+  "platforms": [
+    "linux"
+  ],
+  "license": "",
+  "homepage": "https://github.com/bufflorosz/BuffloZip",
+  "title_en": "BuffloZip — extract by drag & drop, 20 extract paths",
+  "description_en": "BuffloZip v25 size spec (13px body, 20px toolbar icons) plus fast hover tooltips only, no program name before the menu.",
+  "title_ko": "BuffloZip — 드래그앤드롭 풀기, 풀기 경로 20개",
+  "description_ko": "BuffloZip v25 사이즈 규격(본문 13px·도구모음 아이콘 20px)에 빠른 마우스오버 툴팁만 추가, 메뉴 앞 프로그램 이름 없음.",
+  "install_ubuntu": "mkdir bufflozip && unzip bufflozip-261220-v28.zip -d bufflozip && cd bufflozip && ./build-appimage.sh --install-deps --install",
+  "install_arch": "mkdir bufflozip && unzip bufflozip-261220-v28.zip -d bufflozip && cd bufflozip && ./build-appimage.sh --install-deps --install",
+  "source_zip": "bufflozip-261220-v28.zip",
+  "made_by": "Bufflo (Rust + Tauri)"
+}
